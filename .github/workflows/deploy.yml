@@ -32,7 +32,7 @@ jobs:
 
       - name: Build production bundle
         env:
-          VITE_BASE_PATH: /tnu-hrms-frontend/
+          VITE_BASE_PATH: /tnu_HRMS/
           VITE_STANDALONE_DEMO: "true"
         run: npm run build
 
