@@ -1,6 +1,8 @@
 # Repository Structure & Feature List
 ## The Neotia University (TNU) — HRMS Module III Frontend
 
+**Live Frontend:** [Open TNU HRMS Module III Portal](https://monalisasjana37-art.github.io/tnu_HRMS/)
+
 ---
 
 ## 1. Repository Directory Structure

@@ -2,6 +2,9 @@
 ### Performance Management Automation System (SPA)
 
 [![Deploy to GitHub Pages](https://github.com/monalisasjana37-art/tnu_HRMS/actions/workflows/deploy.yml/badge.svg)](https://github.com/monalisasjana37-art/tnu_HRMS/actions/workflows/deploy.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20HRMS%20Frontend-GitHub%20Pages-1d4ed8?style=flat-square)](https://monalisasjana37-art.github.io/tnu_HRMS/)
+
+> **[Launch Live TNU HRMS Frontend Portal →](https://monalisasjana37-art.github.io/tnu_HRMS/)**
 
 The **TNU HRMS Module III Frontend** is an enterprise React 19 + TypeScript + Tailwind CSS v4 Single Page Application built for **The Neotia University (TNU)**. It provides persona-scoped dashboards and end-to-end digital workflows for Faculty UGC PBAS / Evaluation Committee Meetings (ECM), KRA/KPI Goal Setting & Quarterly Reviews (Q1–Q4), Group-D Monthly Appraisals, Executive Evaluation Matrices, and Stage 5 Governance (Appeals, PIPs, 360° Feedback).
 
@@ -9,7 +12,7 @@ The **TNU HRMS Module III Frontend** is an enterprise React 19 + TypeScript + Ta
 
 ## Live Deployment (GitHub Pages)
 
-- **Deployment Target:** `https://monalisasjana37-art.github.io/tnu_HRMS/`
+- **Live Frontend URL:** [https://monalisasjana37-art.github.io/tnu_HRMS/](https://monalisasjana37-art.github.io/tnu_HRMS/)
 - **Hosting Mode:** Configured with a **Standalone Client-Side Demo API Adapter** (`src/services/demoApiAdapter.ts`) backed by `localStorage` so all 11 institutional roles, workflows, analytics, and report exports run interactively on static hosting without a live backend server.
 - **External Backend Support:** Set `VITE_API_BASE_URL` and `VITE_STANDALONE_DEMO=false` in `.env` to connect directly to a live Express.js / PostgreSQL backend.
 

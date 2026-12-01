@@ -4,6 +4,7 @@
 **Version:** 1.0.0  
 **Product Owner:** The Neotia University (Academic & HR Governance Directorate)  
 **Platform:** Web Single Page Application (React 19 + TypeScript + Vite)  
+**Live Frontend:** [Open TNU HRMS Module III Portal](https://monalisasjana37-art.github.io/tnu_HRMS/)  
 
 ---
 
